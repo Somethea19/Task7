@@ -1,0 +1,310 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\\Task06_20-07-2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|e:\\c#\\task06_20-07-2026\\task06\\ui\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\dal\\paymentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\dal\\paymentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|e:\\c#\\task06_20-07-2026\\task06\\ui\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\dal\\userdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\dal\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\dal\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\ui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\ui\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|E:\\C#\\Task06_20-07-2026\\task06\\dal\\bookingdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9117A5C8-0CC0-47C7-B495-C9820FF4CD1F}|Task06\\Task06.csproj|solutionrelative:task06\\dal\\bookingdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Payment.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\Payment.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\Payment.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\Payment.cs [Design]",
+              "RelativeToolTip": "Task06\\UI\\Payment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T07:15:28.841Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentDAL.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\PaymentDAL.cs",
+              "RelativeDocumentMoniker": "Task06\\DAL\\PaymentDAL.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\PaymentDAL.cs",
+              "RelativeToolTip": "Task06\\DAL\\PaymentDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T07:13:41.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDAL.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\UserDAL.cs",
+              "RelativeDocumentMoniker": "Task06\\DAL\\UserDAL.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\UserDAL.cs",
+              "RelativeToolTip": "Task06\\DAL\\UserDAL.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAswKsAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T06:37:45.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmCustomer.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmCustomer.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmCustomer.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmCustomer.cs [Design]",
+              "RelativeToolTip": "Task06\\UI\\FrmCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T06:48:31.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\Payment.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\Payment.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\Payment.cs",
+              "RelativeToolTip": "Task06\\UI\\Payment.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowKsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T15:32:15.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\FrmMain.cs",
+              "RelativeDocumentMoniker": "Task06\\FrmMain.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\FrmMain.cs",
+              "RelativeToolTip": "Task06\\FrmMain.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAIAwwGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T06:36:24.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\FrmMain.cs",
+              "RelativeDocumentMoniker": "Task06\\FrmMain.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\FrmMain.cs [Design]",
+              "RelativeToolTip": "Task06\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T06:24:08.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmBooking.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmBooking.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmBooking.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmBooking.cs",
+              "RelativeToolTip": "Task06\\UI\\FrmBooking.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIA/wD0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:30:33.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDAL.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\CustomerDAL.cs",
+              "RelativeDocumentMoniker": "Task06\\DAL\\CustomerDAL.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\CustomerDAL.cs",
+              "RelativeToolTip": "Task06\\DAL\\CustomerDAL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:04:02.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmUser.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmUser.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmUser.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmUser.cs",
+              "RelativeToolTip": "Task06\\UI\\FrmUser.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:20:30.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Task06\\Models\\Payment.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\Models\\Payment.cs",
+              "RelativeToolTip": "Task06\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T07:24:15.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmUser.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmUser.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmUser.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmUser.cs [Design]",
+              "RelativeToolTip": "Task06\\UI\\FrmUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T06:38:35.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\DbConnection.cs",
+              "RelativeDocumentMoniker": "Task06\\DAL\\DbConnection.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\DbConnection.cs",
+              "RelativeToolTip": "Task06\\DAL\\DbConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T02:49:40.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Task06\\Models\\Customer.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\Models\\Customer.cs",
+              "RelativeToolTip": "Task06\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:08:46.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmRoom.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmRoom.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmRoom.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmRoom.cs",
+              "RelativeToolTip": "Task06\\UI\\FrmRoom.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:31:33.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmRoom.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmRoom.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmRoom.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmRoom.cs [Design]",
+              "RelativeToolTip": "Task06\\UI\\FrmRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:31:31.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmCustomer.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmCustomer.cs",
+              "RelativeDocumentMoniker": "Task06\\UI\\FrmCustomer.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\UI\\FrmCustomer.cs",
+              "RelativeToolTip": "Task06\\UI\\FrmCustomer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:19:06.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingDAL.cs",
+              "DocumentMoniker": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\BookingDAL.cs",
+              "RelativeDocumentMoniker": "Task06\\DAL\\BookingDAL.cs",
+              "ToolTip": "E:\\C#\\Task06_20-07-2026\\Task06\\DAL\\BookingDAL.cs",
+              "RelativeToolTip": "Task06\\DAL\\BookingDAL.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:04:41.654Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
